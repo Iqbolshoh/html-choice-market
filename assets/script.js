@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
 document.querySelectorAll('.add-to-cart').forEach(btn => {
     btn.addEventListener('click', function() {
         const orig = this.innerHTML;
-        this.innerHTML = '<i class="fas fa-check"></i> Qo\'shildi!';
+        this.innerHTML = '<i class="fas fa-check"></i> Added!';
         this.style.background = 'linear-gradient(135deg, #00b894, #00cec9)';
         setTimeout(() => {
             this.innerHTML = orig;
@@ -105,7 +105,7 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
     e.preventDefault();
     const btn = this.querySelector('.btn-submit');
     const orig = btn.innerHTML;
-    btn.innerHTML = '<i class="fas fa-check"></i> Yuborildi!';
+    btn.innerHTML = '<i class="fas fa-check"></i> Sent!';
     btn.style.background = 'linear-gradient(135deg, #00b894, #00cec9)';
     btn.disabled = true;
     setTimeout(() => {
@@ -148,4 +148,4 @@ document.querySelectorAll('img').forEach(img => {
     });
 });
 
-console.log('🛒 Choice Market Premium - tayyor!');
+console.log('🛒 Choice Market Premium - ready!');
